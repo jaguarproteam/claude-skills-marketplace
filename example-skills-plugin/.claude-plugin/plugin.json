@@ -1,0 +1,8 @@
+{
+  "name": "example-skills",
+  "version": "1.0.0",
+  "description": "Example skills from Anthropic's official repository, including skill-creator for building new skills",
+  "author": {
+    "name": "Anthropic"
+  }
+}

@@ -40,6 +40,15 @@
       "author": {
         "name": "mhattingpete"
       }
+    },
+    {
+      "name": "example-skills",
+      "source": "./example-skills-plugin",
+      "description": "Example skills from Anthropic's official repository, including skill-creator for building new skills with proper structure and best practices",
+      "version": "1.0.0",
+      "author": {
+        "name": "Anthropic"
+      }
     }
   ]
 }
