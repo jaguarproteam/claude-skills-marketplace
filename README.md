@@ -58,6 +58,12 @@ claude-skills-marketplace/
 │   │   ├── code-refactor/            # Bulk refactoring skill
 │   │   └── file-operations/          # File analysis skill
 │   └── README.md
+├── hermes-tweet-plugin/               # Hermes Agent X/Twitter plugin
+│   ├── .claude-plugin/
+│   │   └── plugin.json               # Plugin manifest
+│   ├── skills/
+│   │   └── hermes-tweet/             # Hermes Tweet operation skill
+│   └── README.md
 ├── LICENSE
 └── README.md
 ```
@@ -137,6 +143,9 @@ To install individual plugins:
 
 # Install only code operations
 /plugin marketplace add mhattingpete/claude-skills-marketplace/code-operations-plugin
+
+# Install only Hermes Tweet skills
+/plugin marketplace add mhattingpete/claude-skills-marketplace/hermes-tweet-plugin
 ```
 
 ## Available Plugins
@@ -164,6 +173,12 @@ Productivity and workflow optimization skills for analyzing usage patterns, audi
 High-precision code manipulation operations including line-based insertion, bulk refactoring, and file analysis. Converted from [code-copy-mcp](https://github.com/mhattingpete/code-copy-mcp) to native Claude Code skills.
 
 [View Plugin Documentation →](code-operations-plugin/README.md)
+
+### Hermes Tweet Plugin
+
+Hermes Agent X/Twitter setup and guarded operation skills for installing Hermes Tweet, configuring `XQUIK_API_KEY`, using `tweet_explore` and `tweet_read`, and keeping `tweet_action` behind explicit action gating.
+
+[View Plugin Documentation →](hermes-tweet-plugin/README.md)
 
 ## Available Skills
 
@@ -266,6 +281,23 @@ Perform bulk code refactoring operations. Auto-switches to execution mode for 10
 - "Replace all var declarations with let or const"
 - "Update all authentication API calls to use the new endpoint"
 - "Convert callbacks to async/await"
+
+---
+
+### Hermes Agent X/Twitter
+
+#### `hermes-tweet`
+Install and operate Hermes Tweet as a native Hermes Agent plugin for X/Twitter exploration, read workflows, and guarded actions.
+
+**Activates when:** User asks to install Hermes Tweet, add Twitter tools to Hermes Agent, configure `XQUIK_API_KEY`, use `tweet_read`, or enable gated X actions.
+
+**Example usage:**
+- "Install Hermes Tweet"
+- "Add Twitter tools to Hermes Agent"
+- "Use tweet_read from Hermes"
+- "Enable X actions in Hermes"
+
+**Safety:** Keeps `tweet_action` blocked until `HERMES_TWEET_ENABLE_ACTIONS=1`.
 
 ---
 
