@@ -145,7 +145,7 @@ To install individual plugins:
 /plugin marketplace add mhattingpete/claude-skills-marketplace/code-operations-plugin
 
 # Install only Hermes Tweet skills
-/plugin marketplace add jaguarproteam/claude-skills-marketplace/hermes-tweet-plugin
+/plugin marketplace add mhattingpete/claude-skills-marketplace/hermes-tweet-plugin
 ```
 
 ## Available Plugins

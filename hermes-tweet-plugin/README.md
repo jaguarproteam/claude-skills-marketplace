@@ -28,7 +28,7 @@ Hermes Tweet adds a Hermes Agent workflow for X/Twitter exploration, read tasks,
 Install the plugin in Claude Code from this marketplace:
 
 ```bash
-/plugin marketplace add jaguarproteam/claude-skills-marketplace/hermes-tweet-plugin
+/plugin marketplace add mhattingpete/claude-skills-marketplace/hermes-tweet-plugin
 ```
 
 Install Hermes Tweet in Hermes Agent:
