@@ -4,6 +4,9 @@
     "name": "mhattingpete",
     "email": "noreply@github.com"
   },
+  "metadata": {
+    "description": "Claude Code skills marketplace for engineering workflows, documentation, productivity, code operations, and Hermes Agent X/Twitter setup."
+  },
   "plugins": [
     {
       "name": "engineering-workflow-skills",
@@ -18,7 +21,7 @@
       "name": "visual-documentation-skills",
       "source": "./visual-documentation-plugin",
       "description": "Skills for creating stunning visual HTML documentation with modern UI design, SVG diagrams, flowcharts, dashboards, timelines, and technical documentation",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "mhattingpete"
       }
@@ -48,6 +51,15 @@
       "version": "1.0.0",
       "author": {
         "name": "Anthropic"
+      }
+    },
+    {
+      "name": "hermes-tweet-skills",
+      "source": "./hermes-tweet-plugin",
+      "description": "Hermes Agent X/Twitter setup and guarded operation skills",
+      "version": "0.1.0",
+      "author": {
+        "name": "Xquik"
       }
     }
   ]
